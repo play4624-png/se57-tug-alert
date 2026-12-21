@@ -758,7 +758,7 @@
         "Work": "DE",
         "B": "-",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서52"
       },
       "BOW FORTITUDE|2026/12/22 10:00|WAK-1|GSP-5|#1": {
         "선박명": "BOW FORTITUDE",
@@ -1124,8 +1124,6 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "16d75482069c7f846007e9c29cfdecb58adf6e2f2cf57e1fd71f75bf46bbbf8d": 1797839749.459805,
-    "923e2c21b9d4b882f6731a206b81cca8ca053e2a205997c208eef5a1ab860ff3": 1797839750.156183,
     "574ffd52811350df61e426d7191b6b669165e36a0c050cd32e9ee036b0b71c14": 1797840067.118707
   },
   "telegram_offset": 555698247
