@@ -578,7 +578,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서57,마36"
       },
       "SH VENUS|2026/12/30 07:30|GSU-1|PS-3|#1": {
         "선박명": "SH VENUS",
@@ -614,7 +614,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서57"
       },
       "EXCELLENCE|2026/12/30 08:00|PS-3|YGL|#1": {
         "선박명": "EXCELLENCE",
@@ -650,7 +650,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "양50,한50,산50"
       },
       "JAEWON STELLA|2026/12/30 08:30|WA-W|CTS|#1": {
         "선박명": "JAEWON STELLA",
@@ -1003,6 +1003,9 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "5613de8da358db7cf4e96ddc7d12730d9c90f45d49f687cdc810c8e60a575b67": 1798531532.919524,
+    "59ef8543bd4ba907e3534a9297c23121cddfbf18464eb67163ae95994ee1290a": 1798531533.49175
+  },
   "telegram_offset": 555698247
 }
